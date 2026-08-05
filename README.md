@@ -37,7 +37,8 @@ An AI-powered omnichannel customer communication platform that centralizes conve
 - Dotenv
 
 ### AI Workflow Using Make
-![Uploading AI Assistance.jpg…]()
+<img width="1365" height="608" alt="image" src="https://github.com/user-attachments/assets/75d72caa-2910-4ef7-8b67-4324c38d0aa8" />
+
 
 ---
 
