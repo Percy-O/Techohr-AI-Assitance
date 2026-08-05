@@ -1,0 +1,6 @@
+{
+  "name": "Customer Chat Hub",
+  "description": "A professional customer chat portal with Webhook integration for Make.com to automate replies via AI agents.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
