@@ -1,4 +1,4 @@
-# Customer Chat Hub
+# Techohr AI Assistance
 
 An AI-powered omnichannel customer communication platform that centralizes conversations from multiple messaging channels into a single dashboard. The application enables businesses to manage customer interactions, onboard new customers, automate responses, and provide a seamless support experience.
 
