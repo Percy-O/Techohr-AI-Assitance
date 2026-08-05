@@ -36,6 +36,9 @@ An AI-powered omnichannel customer communication platform that centralizes conve
 - Google GenAI SDK
 - Dotenv
 
+### AI Workflow Using Make
+![Uploading AI Assistance.jpg…]()
+
 ---
 
 ## Project Structure
